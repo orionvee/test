@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking/Contact | OrionFix</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <img src="OrionFix Logo.png" alt="OrionFix Logo">
+            </a>
+
+            <button class="menu-button" id="menuButton">Menu</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact / Booking</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <h2>Booking</h2>
+            <p>Book a service, request a quote, send a message, or call OrionFix directly.</p>
+        </section>
+
+        <section class="form-section">
+            <form id="bookingForm" action="#" method="get">
+                <h2>Booking and Quote Form</h2>
+
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required title="Enter your phone number">
+
+                <label for="service">Service Required</label>
+                <select id="service" name="service" required>
+                    <option value="">Select a service</option>
+                    <option value="Plumbing Repairs">Plumbing Repairs</option>
+                    <option value="Furniture Assembly">Furniture Assembly</option>
+                    <option value="Painting">Painting</option>
+                    <option value="Electrical Maintenance">Electrical Maintenance</option>
+                    <option value="Garden Maintenance">Garden Maintenance</option>
+                    <option value="General Home Repairs">General Home Repairs</option>
+                </select>
+
+                <label for="requestType">Request Type</label>
+                <select id="requestType" name="requestType" required>
+                    <option value="">Select request type</option>
+                    <option value="Book a Service">Book a Service</option>
+                    <option value="Request a Quote">Request a Quote</option>
+                    <option value="Contact OrionFix">Contact OrionFix</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <p id="formMessage"></p>
+
+                <button type="submit" class="btn">Submit</button>
+                <button type="reset" class="btn reset-btn">Clear</button>
+            </form>
+
+            <div class="contact-box">
+                <h2>Contact OrionFix</h2>
+                <p><strong>Phone:</strong> 0405824177</p>
+                <p><strong>Email:</strong> info@orionfix.com</p>
+                <p><strong>Service Area:</strong> Local handyman support</p>
+                <a href="tel:0405824177" class="btn">Call OrionFix</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 OrionFix. Reliable Handyman Services.</p>
+        <p><a href="tel:0405824177">Call: 0405824177</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

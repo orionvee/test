@@ -1,0 +1,368 @@
+/* Reset browser spacing and sizing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body style to control website font, colours and spacing */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F5F5;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Header style to control top section background */
+header {
+    background-color: #1E3A5F;
+    color: #FFFFFF;
+}
+
+/* Navigation bar to control size, height and alignment */
+.navbar {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+
+/* Logo container to align logo properly */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+/* Logo image to control logo size */
+.logo img {
+    max-height: 90px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Navigation links container to control layout */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+/* Navigation links to control text style */
+.nav-links a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Navigation hover effect to highlight active links */
+.nav-links a:hover,
+.nav-links a.active {
+    color: #F97316;
+}
+
+/* Mobile menu button to control mobile navigation */
+.menu-button {
+    display: none;
+    background-color: #F97316;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Hero section to control welcome section layout */
+.hero {
+    background-color: #1E3A5F;
+    color: #FFFFFF;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* Hero heading to control heading size */
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* Hero paragraph to control text width and spacing */
+.hero p {
+    max-width: 700px;
+    margin: 0 auto 25px auto;
+}
+
+/* Page banner to control page heading section */
+.page-banner {
+    background-color: #1E3A5F;
+    color: #FFFFFF;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Main content sections to control spacing and width */
+.content-section,
+.cards-section,
+.form-section {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+}
+
+/* White containers to control background and rounded corners */
+.content-section,
+.card,
+form,
+.contact-box {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+}
+
+/* Content section to control inside spacing */
+.content-section {
+    padding: 30px;
+}
+
+/* Center class to align text to the middle */
+.center {
+    text-align: center;
+}
+
+/* Headings to control heading colours and spacing */
+h2,
+h3 {
+    color: #1E3A5F;
+    margin-bottom: 12px;
+}
+
+/* White headings for dark sections */
+.hero h2,
+.page-banner h2 {
+    color: #FFFFFF;
+}
+
+/* Card container to control service card layout */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+/* Card style to control service card appearance */
+.card {
+    padding: 22px;
+    border: 1px solid #D1D5DB;
+    transition: transform 0.2s;
+}
+
+/* Card hover effect to create movement */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Main buttons to control button design */
+.btn,
+.details-button {
+    display: inline-block;
+    background-color: #F97316;
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 18px;
+    margin-top: 12px;
+    text-decoration: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover effect to change colour */
+.btn:hover,
+.details-button:hover {
+    background-color: #EA580C;
+}
+
+/* Secondary button to control alternative button style */
+.secondary-btn {
+    background-color: transparent;
+    border: 2px solid #F97316;
+    color: #F97316;
+    margin-left: 10px;
+}
+
+/* Secondary button hover effect */
+.secondary-btn:hover {
+    background-color: #F97316;
+    color: #FFFFFF;
+}
+
+/* Reset button to control reset colour */
+.reset-btn {
+    background-color: #1E3A5F;
+}
+
+/* Form section to control booking/contact layout */
+.form-section {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+}
+
+/* Form and contact box to control spacing */
+form,
+.contact-box {
+    padding: 25px;
+}
+
+/* Labels to control form text appearance */
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Input fields to control form design */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #D1D5DB;
+    border-radius: 5px;
+}
+
+/* Service details section to control hidden content */
+.service-details {
+    display: none;
+    margin-top: 12px;
+    background-color: #F5F5F5;
+    padding: 10px;
+    border-left: 4px solid #F97316;
+}
+
+/* Show class to display hidden content */
+.show {
+    display: block;
+}
+
+/* Success message to control success text colour */
+.success {
+    color: #16A34A;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* Error message to control error text colour */
+.error {
+    color: #DC2626;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* Footer to control footer design */
+footer {
+    background-color: #1E3A5F;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Footer links to control footer link colour */
+footer a {
+    color: #F97316;
+    text-decoration: none;
+}
+
+/* Images to make website responsive */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Mobile responsive section to control mobile layout */
+@media (max-width: 768px) {
+
+    /* Navbar mobile layout to wrap content */
+    .navbar {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 12px 20px;
+    }
+
+    /* Mobile logo size control */
+    .logo img {
+        max-height: 65px;
+    }
+
+    /* Show mobile menu button */
+    .menu-button {
+        display: block;
+    }
+
+    /* Navigation links mobile layout */
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        margin-top: 15px;
+        gap: 10px;
+        text-align: center;
+    }
+
+    /* Show navigation links when menu is clicked */
+    .nav-links.show-menu {
+        display: flex;
+    }
+
+    /* Navigation list items full width */
+    .nav-links li {
+        width: 100%;
+    }
+
+    /* Mobile navigation links spacing */
+    .nav-links a {
+        display: block;
+        padding: 10px;
+    }
+
+    /* Cards mobile layout to stack vertically */
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Form mobile layout to stack vertically */
+    .form-section {
+        grid-template-columns: 1fr;
+    }
+
+    /* Hero section mobile spacing */
+    .hero {
+        padding: 50px 20px;
+    }
+
+    /* Hero heading mobile size */
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    /* Hero paragraph mobile size */
+    .hero p {
+        font-size: 15px;
+    }
+
+    /* Secondary button mobile spacing */
+    .secondary-btn {
+        margin-left: 0;
+        display: block;
+        margin-top: 12px;
+    }
+
+    /* Mobile section padding control */
+    .content-section,
+    .cards-section,
+    .form-section {
+        padding: 15px;
+    }
+}
